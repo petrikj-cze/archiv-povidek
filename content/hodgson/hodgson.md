@@ -1,0 +1,3 @@
+William Hope Hodgson (1877–1918) byl anglický spisovatel, básník a esejista, který patřil k nejvýznamnějším průkopníkům moderního hororu, sci-fi a podivné fikce (weird fiction).
+
+V mládí utekl z domova na moře a několik let pracoval jako námořník. Drsné zážitky ze širého oceánu se staly klíčovým motivem jeho tvorby, která se proslavila především temnou a tísnivou atmosférou námořního hororu. Po návratu na pevninu se věnoval kulturistice, otevřel si vlastní školu fyzické kultury a začal naplno psát.
