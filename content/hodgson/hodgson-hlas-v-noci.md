@@ -14,6 +14,8 @@ publishedAt: ""
 originalText: Wikisource
 originalUrl: https://en.wikisource.org/wiki/Avon_Fantasy_Reader/Issue_01/The_Voice_in_the_Night
 rights: Public Domain
+epub: true
+pdf: true
 ---
 
 Byla temná noc bez jediné hvězdy. Uvízli jsme v Severním Pacifiku. Naši přesnou pozici neznám, neboť slunce bylo po celý ten únavný a dusný týden skryto za lehkým oparem. Vznášel se ve výšce stěžňů a čas od času klesal a zahaloval okolní moře.
