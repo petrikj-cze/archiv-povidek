@@ -9,11 +9,13 @@ firstPublished: 1905
 genre: Horor
 readingTime: 18
 translationVersion: 1.0
-status: draft
+status: published
 publishedAt: ""
 originalText: Wikisource
 originalUrl: https://en.wikisource.org/wiki/A_Tropical_Horror
 rights: Public Domain
+epub: false
+pdf: false
 ---
 
 Byli jsme stotřicet dní pryč z Melbourne a po tři týdny jsme leželi v tom dusivém bezvětří. 

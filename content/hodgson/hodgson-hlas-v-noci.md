@@ -9,7 +9,7 @@ firstPublished: 1907
 genre: Horor
 readingTime: 18
 translationVersion: 1.0
-status: draft
+status: published
 publishedAt: ""
 originalText: Wikisource
 originalUrl: https://en.wikisource.org/wiki/Avon_Fantasy_Reader/Issue_01/The_Voice_in_the_Night
